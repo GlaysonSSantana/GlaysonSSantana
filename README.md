@@ -21,6 +21,8 @@ Projeto de informação em saúde voltado especialmente à população negra. Re
 
 Aplicação web para acompanhar a produção, a execução do contrato e os indicadores de receita, custos e margem em um só painel.
 
+![Painel demonstrativo da Rise Holding - Controladoria Financeira com dados fictícios](imagens/painel-rise-controladoria.jpg)
+
 O código dos dois projetos fica em repositórios privados.
 
 ## 🗓️ Em planejamento
