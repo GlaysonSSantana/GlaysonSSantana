@@ -17,6 +17,14 @@
 Projeto de informação em saúde voltado especialmente à população negra. Reúne conteúdos acessíveis sobre saúde, direitos e como encontrar atendimento no SUS.
 **Minha atuação:** DPO (encarregado de proteção de dados) do projeto.
 
+#### Pulso Vivo - App
+
+<img src="imagens/pulso-vivo-app.png" width="320" alt="Prévia da biblioteca do aplicativo Pulso Vivo em um tablet Android">
+
+#### Pulso Vivo - Portal
+
+![Página inicial pública do portal Pulso Vivo](imagens/pulso-vivo-portal.jpg)
+
 ### Rise Holding - Controladoria Financeira
 
 Aplicação web para acompanhar a produção, a execução do contrato e os indicadores de receita, custos e margem em um só painel.
