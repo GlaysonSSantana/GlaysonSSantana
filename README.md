@@ -19,11 +19,11 @@ Projeto de informação em saúde voltado especialmente à população negra. Re
 
 #### Pulso Vivo - App
 
-<img src="imagens/pulso-vivo-app.png" width="320" alt="Prévia da biblioteca do aplicativo Pulso Vivo em um tablet Android">
+<a href="https://pulso-vivo.pages.dev/baixar"><img src="imagens/pulso-vivo-app.png" width="320" alt="Prévia da biblioteca do aplicativo Pulso Vivo em um tablet Android"></a>
 
 #### Pulso Vivo - Portal
 
-![Página inicial pública do portal Pulso Vivo](imagens/pulso-vivo-portal.jpg)
+[![Página inicial pública do portal Pulso Vivo](imagens/pulso-vivo-portal.jpg)](https://pulso-vivo.pages.dev/)
 
 ### Rise Holding - Controladoria Financeira
 
